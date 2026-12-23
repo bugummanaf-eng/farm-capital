@@ -1,0 +1,270 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farm Capital | Agriculture & Livestock</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0c0c0c;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #40351f;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #d6b45c;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 13px;
+}
+
+.hero {
+  padding: 90px 7%;
+  text-align: center;
+  background: linear-gradient(#0009,#000b),
+  url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400') center/cover;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #e3c16d;
+  line-height: 1.2;
+}
+
+.hero p {
+  margin: 20px auto;
+  max-width: 550px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d6b45c;
+  color: #111;
+  padding: 13px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+section {
+  padding: 55px 7%;
+}
+
+.heading {
+  text-align: center;
+  color: #e3c16d;
+  font-size: 29px;
+  margin-bottom: 25px;
+}
+
+.about {
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+  color: #ccc;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #191919;
+  border: 1px solid #4b3d20;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card h3 {
+  color: #e3c16d;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.info {
+  background: #171717;
+  text-align: center;
+}
+
+.info p {
+  color: #ccc;
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #ccc;
+  margin: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #050505;
+  color: #aaa;
+  border-top: 1px solid #40351f;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 33px;
+  }
+
+  nav a {
+    margin-left: 5px;
+    font-size: 11px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">FARM CAPITAL</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#livestock">Livestock</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Growing Agriculture,<br>Building Tomorrow.</h1>
+<p>Discover modern agriculture, livestock farming and sustainable farm projects with Farm Capital.</p>
+<a class="btn" href="#about">Discover Our Farm</a>
+</div>
+
+<section id="about">
+<h2 class="heading">About Farm Capital</h2>
+<p class="about">
+Farm Capital is an agricultural project focused on livestock,
+responsible farming and sustainable food production.
+Our goal is to promote transparency, quality and responsible
+agricultural development.
+</p>
+</section>
+
+<section id="livestock">
+<h2 class="heading">Our Livestock</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=600" alt="Cow">
+<div class="card-content">
+<h3>Cattle Farming</h3>
+<p>Learn about cattle care, feeding, breeding and farm management.</p>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Dog">
+<div class="card-content">
+<h3>Animal Care</h3>
+<p>Responsible animal care and proper livestock management.</p>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Cat">
+<div class="card-content">
+<h3>Small Animal Care</h3>
+<p>Explore responsible care and animal welfare practices.</p>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?w=600" alt="Rabbit">
+<div class="card-content">
+<h3>Rabbit Farming</h3>
+<p>Discover rabbit housing, nutrition and responsible breeding.</p>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484557985045-edf25e08da73?w=600" alt="Sheep">
+<div class="card-content">
+<h3>Sheep Farming</h3>
+<p>Learn about sheep health, feeding and farm production.</p>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=600" alt="Farm">
+<div class="card-content">
+<h3>Farm Development</h3>
+<p>Explore sustainable agricultural development and farm operations.</p>
+</div></div>
+
+</div>
+</section>
+
+<section class="info">
+<h2 class="heading">Our Commitment</h2>
+<p>We believe in responsible farming, transparent operations,
+animal welfare and sustainable agricultural practices.
+All farm project information should be supported by
+verifiable records and clearly explained costs and risks.</p>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="heading">Contact Farm Capital</h2>
+<p>Have questions about our agricultural projects?</p>
+<p>Contact our team for more information.</p>
+<a class="btn" href="mailto:YOUR-EMAIL@example.com">Contact Us</a>
+</section>
+
+<footer>
+<p>© 2026 Farm Capital. All rights reserved.</p>
+<p>Agriculture • Livestock • Sustainability</p>
+<p>Farm information only. No guaranteed financial returns.</p>
+</footer>
+
+</body>
+</html>
